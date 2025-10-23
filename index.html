@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios 3</title>
+</head>
+<body>
+    <h1>Formularios 3</h1>
+    <form action="procesa.php" method="post">
+    <fieldset>
+        <legend>Datos</legend>
+        <p>
+           <label for="Nombre">Nombre</label>
+           <input type="text" name="Nombre" required id="Nombre" 
+           maxlength="10" minlength="5" placeholder="Escriba"
+           autofocus> 
+        </p>
+        <p>
+            <label for="Apellidos">Apellidos</label>
+           <input type="text" name="Apellidos" required id="Apellidos"
+           maxlength="10" minlength="5" placeholder="Escriba">
+        </p>
+        <p>
+            <label for="Población">Población</label>
+           <input type="text" name="Población" id="Población" 
+           value="Ciudad Real" maxlength="20" readonly>
+        </p>
+        <p>
+            <label for="Edad">Edad</label>
+            <input type="number" name="Edad" value="1" id="Edad"
+            max="100" min="1">
+        </p>
+        <p>
+            Género:
+            <label for="Hombre">Hombre</label>
+            <input type="radio" name="Genero" value="H" id="Hombre">
+        
+            <label for="Mujer">Mujer</label>
+             <input type="radio" name="Genero" value="M" id="Mujer">
+        </p>
+        <p>
+            <label for="Fumador">Fumador</label>
+            <input type="checkbox" name="Fumador" id="Fumador" disabled>
+        </p>
+    </fieldset>   
+<!--Botones de envio y reseteo-->
+         <p>
+            <input type="submit" value="Enviar">
+             <input type="reset" value="Borrar campos">
+        </p>
+     
+    </form>
+</body>
+</html>
